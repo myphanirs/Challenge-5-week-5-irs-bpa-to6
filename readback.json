@@ -1,0 +1,25 @@
+{
+  "model": "course.learner_38.case_selection_model",
+  "model_description": "This model provides a relative risk score for each case based on tax return features.",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "cdd8d963f44d4e79ac87953e8fce2ea5",
+      "description": "Trained on the course training table with week 4 features including all income fields."
+    },
+    {
+      "version": "2",
+      "run_id": "c11285b1ca7045ea9cf644b8cf5bf81c",
+      "description": ""
+    },
+    {
+      "version": "3",
+      "run_id": "41fff0e93e29423e8184994a3e2e06e6",
+      "description": "Rolled back: the case review team found this version, trained without the other income field, selected 8 of 15 returns with wrong tax versus 14 for version 1; it missed 6 cases (CS-2026-0412, CS-2026-0419, CS-2026-0423, CS-2026-0431, CS-2026-0436, CS-2026-0440), each reporting other income (line 8) above $15,000."
+    }
+  ],
+  "read_at": "2026-12-11T15:57:59+00:00"
+}

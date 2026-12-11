@@ -1,0 +1,7 @@
+{
+  "feature": "other_income_amt",
+  "training_average": 7584.05,
+  "batch_average": 14959.356,
+  "action": "retrain",
+  "reason": "other_income_amt moved most: its average nearly doubled (7584.05 in training, 14959.356 in the replayed batch, a 97% change), so the version in use now scores many returns with more other income than it was trained on. Rolling back is not an option (version 1 is already champion, and version 3, trained without other income, missed cases with other income above $15,000), and accepting ignores a change this large, so retrain on returns that include the later season. Next I will watch agi_amt and total_income, which rose about 12% and follow other income, and check whether other_income_amt starts deciding the score on its own."
+}
